@@ -1,0 +1,57 @@
+/* Reset simple */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Background blanc cassé */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5f5f0; /* blanc cassé */
+}
+
+/* Barre de navigation */
+.navbar {
+    background-color: #5c3a21; /* couleur chocolat */
+    padding: 15px 0;
+}
+
+/* Liste menu */
+.navbar ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+}
+
+/* Onglets */
+.navbar ul li {
+    margin: 0 20px;
+}
+
+/* Liens */
+.navbar ul li a {
+    text-decoration: none;
+    color: white;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+/* Effet hover */
+.navbar ul li a:hover {
+    color: #ffd699;
+}
+
+/* Contenu centré */
+.content {
+    height: 80vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Texte principal */
+.content h1 {
+    font-size: 40px;
+    color: #5c3a21; /* chocolat */
+}
